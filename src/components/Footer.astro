@@ -18,7 +18,7 @@ import { socialLinks } from '../links.ts';
 		{
 			socialLinks.map(({ href, icon, label }) => (
 				<a href={href}>
-					<Icon name={icon} size="1em" />
+					<Icon name={icon} size="1em" is:inline />
 					{label}
 				</a>
 			))
